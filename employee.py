@@ -13,3 +13,6 @@ print("Employee ID:", emp_id)
 print("Name:", name)
 print("Department:", department)
 print("Salary:", salary)
+
+experience = "5 Years"
+print("Experience:", experience)
